@@ -1,0 +1,86 @@
+
+.panel {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+}
+
+.iconWrapper {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+.title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.priceDisplay {
+    margin: 1.5rem 0;
+}
+
+.label {
+    font-size: 0.875rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #fbbf24;
+    line-height: 1;
+    margin-top: 0.5rem;
+}
+
+.currency {
+    font-size: 1.125rem;
+    color: #fcd34d;
+    margin-left: 0.25rem;
+}
+
+.button {
+    background-color: #eab308;
+    color: #0f172a;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 250px;
+}
+
+.button:hover {
+    background-color: #facc15;
+}
+
+.button:active {
+    transform: scale(0.98);
+}
+
+.buttonDisabled {
+    background-color: #475569;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.disclaimer {
+    margin-top: 1rem;
+    font-size: 0.75rem;
+    color: #64748b;
+}
